@@ -1,0 +1,6 @@
+.godot/
+.export/
+build/*
+!build/.gitkeep
+*.tmp
+*.log
