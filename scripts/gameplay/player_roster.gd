@@ -22,6 +22,9 @@ func _init(
     bench_capacity = maxi(1, p_bench_capacity)
     board = HexBoard.new(board_width, board_height)
 
+func can_add_unit() -> bool:
+    return bench.size() < bench_capacity
+
 func add_unit(instance_id: String, definition_id: String) -> bool:
     if owner_id.is_empty() or instance_id.is_empty() or definition_id.is_empty():
         return false
